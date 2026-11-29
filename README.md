@@ -1,6 +1,9 @@
 # Shinsa (審査) — Prompt-Orchestrated Compliance Assessment for Claude Code
 
-AI-first compliance assessment that scans codebases against ISO 27001:2022 Annex A and NIST SP 800-53 Rev 5 with evidence-backed findings tied to specific files and line numbers.
+[![License MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/allsmog/shinsa-plugin)](https://github.com/allsmog/shinsa-plugin/releases)
+
+Claude Code plugin for assessing code and configuration against ISO 27001 Annex A and NIST SP 800-53 controls, with source-linked reports.
 
 Shinsa is still markdown prompts, reference skills, and small validation scripts. The product focus is now enterprise evidence packs: assessors write artifacts, cold reviewers challenge them, and final reports are structured for Security/GRC review.
 
@@ -13,6 +16,8 @@ Shinsa is still markdown prompts, reference skills, and small validation scripts
 - Review provenance in `shinsa-state.json` schema `1.4.0`
 - Maintainer planning and implementation commands for extending Shinsa itself
 - Eval harness scripts for trigger checks, evidence anchoring, evidence-pack section checks, inventory drift, and reviewer pass rate
+
+[See the installation steps](#installation).
 
 ## Installation
 
